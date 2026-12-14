@@ -91,6 +91,17 @@ make dict:
 { name: mp3
  img: imagename }
 
+import pygame 
+from pygame import mixer
+
 def music():
+    enumerate
     x = input("What song would you like to listen to? (1-3 inclusive)")
-    
+    pygame.mixer.music
+    pygame.mixer.music.load()
+    load("Fur Elise for Violin - Beethoven - William Yun Violin.mp3")
+    load(fileobj, "Fur Elise for Violin - Beethoven - William Yun Violin.mp3")
+    pygame.mixer.music.play()
+    play(loops=0, start=0.0, fade_ms=0)
+
+    "Bach - Minuet in G Major (BWV Anh. 114) Violin and Piano SHEET MUSIC"
