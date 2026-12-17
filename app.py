@@ -87,21 +87,30 @@ submit.pack(pady=10)
 
 window.mainloop()
 
-make dict:
-{ name: mp3
- img: imagename }
-
-playlist: [{
-    "name" = 
+playlist = [{
+    "name": "Fur Elise for Violin - Beethoven - William Yun Violin.mp3"
+    "image": ""
+},
+{
+    "name" = ""
     "image" =
-}]
+}
+]
 import pygame 
 from pygame import mixer
 
 def music():
     enumerate
     x = input("What song would you like to listen to? (1-3 inclusive)")
-    pygame.mixer.music
+    pygame.mixer.music[playlist]["name"][x]
     pygame.mixer.music.load()
     pygame.mixer.music.set_volume()
+    pygame.mixer.music.play([playlist]["name"][x])
+
+def rewind():
+    pygame.mixer.music.rewind()
+
+def stop():
+    pygame.mixer.music.stop()
+    
     "Bach - Minuet in G Major (BWV Anh. 114) Violin and Piano SHEET MUSIC"
