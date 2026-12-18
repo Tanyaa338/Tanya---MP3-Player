@@ -3,9 +3,9 @@ import tkinter as tk
 window = tk.Tk()
 window.geometry("300x200")
 
-tk.Label(window, text="Top", bg="lightblue").pack(fill="x")
-tk.Label(window, text="Middle", bg="white").pack(fill="both", expand=True)
-tk.Label(window, text="Bottom", bg="lightpink").pack(fill="x")
+tk.Label(window, text="Top", bg="lightpink").pack(fill="x")
+tk.Label(window, text="Middle", bg="lightyellow").pack(fill="both", expand=True)
+tk.Label(window, text="Bottom", bg="lightblue").pack(fill="x")
 
 window.mainloop()
 
@@ -87,15 +87,16 @@ submit.pack(pady=10)
 
 window.mainloop()
 
+
 playlist = [{
     "name": "Fur Elise for Violin - Beethoven - William Yun Violin.mp3"
     "image": ""
 },
 {
-    "name" = ""
-    "image" =
-}
-]
+    "name" = "The Polar Express.mp3"
+    "image" = "polar-express3.jpg"
+}]
+
 import pygame 
 from pygame import mixer
 
