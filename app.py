@@ -88,14 +88,18 @@ submit.pack(pady=10)
 window.mainloop()
 
 
-playlist = [{
-    "name": "Fur Elise for Violin - Beethoven - William Yun Violin.mp3"
-    "image": ""
-},
-{
-    "name" = "The Polar Express.mp3"
-    "image" = "polar-express3.jpg"
-}]
+playlist = [
+    {
+        "name": "Fur Elise"
+        "file": "Fur Elise for Violin - Beethoven - William Yun Violin.mp3"
+        "image": ""
+    },
+    {
+        "name": "Polar Express"
+        "file" = "The Polar Express.mp3"
+        "image" = "polar-express3.jpg" 
+    }
+]
 
 import pygame 
 from pygame import mixer
